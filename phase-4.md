@@ -28,35 +28,38 @@ Sample outputs are saved in `audit.txt`, `objects.txt` and `report.md`.
 
 **40** Administrators page showing the REST API administrator
 
-![40](screenshots/40.png)
+<img width="989" height="817" alt="40" src="https://github.com/user-attachments/assets/24154b02-11bb-4dc3-9c5c-cd68b98cfa81" />
+
 
 **41** API test with curl and Python
 
-![41](screenshots/41.png)
+<img width="1170" height="76" alt="41" src="https://github.com/user-attachments/assets/b04c5910-540b-479b-a4b4-142516b12f83" />
+
 
 **42** Backup script output
 
-![42](screenshots/42.png)
+<img width="329" height="177" alt="42" src="https://github.com/user-attachments/assets/d96696cf-0c6d-4353-b04c-33ad513a7e67" />
+
 
 **43** Policy audit output
 
-![43](screenshots/43.png)
+<img width="427" height="134" alt="43" src="https://github.com/user-attachments/assets/22610fe4-73e0-47d1-8014-935f87252f21" />
+
 
 **44** Address object creation output
 
-![44](screenshots/44.png)
+<img width="551" height="235" alt="44" src="https://github.com/user-attachments/assets/2c5623c8-5ecc-4b3a-bf4f-0e145a6570d7" />
+
 
 **45** Address objects in the GUI
 
-![45](screenshots/45.png)
+<img width="617" height="182" alt="45" src="https://github.com/user-attachments/assets/4d0c75ea-ae0d-48dc-a549-26701e54642f" />
+
 
 **46** Health report output
 
-![46](screenshots/46.png)
+<img width="652" height="499" alt="46" src="https://github.com/user-attachments/assets/65c3fe68-c724-435a-8274-ec03706550e6" />
 
-**47** Configuration diff showing the new objects
-
-![47](screenshots/47.png)
 
 ## Security notes
 - Configuration backups are not published because they contain secrets. `*.conf` is in `.gitignore`.
