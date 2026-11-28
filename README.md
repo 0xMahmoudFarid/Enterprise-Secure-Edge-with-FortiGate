@@ -2,6 +2,8 @@
 
 Hands-on project on FortiGate-VM (FortiOS v8.0.2, evaluation license) on VMware Workstation: perimeter security, dynamic routing, hardening and REST API automation.
 
+<img width="1672" height="941" alt="file_0000000075048246b4e4e9a7cfad433f" src="https://github.com/user-attachments/assets/58d17214-a956-41d3-b315-11cea26c3a1e" />
+
 ## Topology
 | Interface | Zone | Network |
 |---|---|---|
