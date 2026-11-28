@@ -26,59 +26,71 @@ Restrict administrative access to the FortiGate, apply least privilege to admini
 
 **26** Baseline nmap against the FortiGate
 
-![26](screenshots/26.png)
+<img width="1648" height="330" alt="26" src="https://github.com/user-attachments/assets/1dcff4fc-db07-45e1-9996-5e2d50c456c4" />
 
 **27** Administrators page before hardening
 
-![27](screenshots/27.png)
+<img width="1252" height="79" alt="27" src="https://github.com/user-attachments/assets/92b65232-9692-4419-bb40-c620ab6cb0cd" />
+
 
 **28** Admin account with trusted host
 
-![28](screenshots/28.png)
+<img width="1094" height="730" alt="28" src="https://github.com/user-attachments/assets/7d1792dd-5907-43de-8256-cb2758a061df" />
+
 
 **29** Access test from allowed and non-allowed source addresses
 
-![29](screenshots/29.png)
+<img width="1658" height="112" alt="29" src="https://github.com/user-attachments/assets/c2bfcf8c-499b-4232-a840-a000d26d6bb1" />
+
 
 **30** Admin profile readonly-audit
 
-![30](screenshots/30.png)
+<img width="1031" height="436" alt="30" src="https://github.com/user-attachments/assets/5b5c854c-9382-450d-ba2e-93488513f420" />
+
 
 **31** auditor account unable to save changes
 
-![31](screenshots/31.png)
+<img width="1919" height="926" alt="31" src="https://github.com/user-attachments/assets/224c38b1-3067-4033-b802-6b165a1e62b8" />
+
 
 **32** Local-in policies
 
-![32](screenshots/32.png)
+<img width="1539" height="874" alt="32" src="https://github.com/user-attachments/assets/b098f90d-754e-49f6-aafa-c449ffcf5bc1" />
 
 **33** Access tests after the local-in policies
 
-![33](screenshots/33.png)
+<img width="1672" height="190" alt="33" src="https://github.com/user-attachments/assets/b3243e60-a6a2-4870-8d5f-6873e4b740b4" />
+
 
 **34** DoS policy list
 
-![34](screenshots/34.png)
+<img width="1837" height="373" alt="34" src="https://github.com/user-attachments/assets/87f98bea-a792-4dd4-8bfe-45f665f386ca" />
+
 
 **35** DoS anomaly settings
 
-![35](screenshots/35.png)
+<img width="1666" height="100" alt="35" src="https://github.com/user-attachments/assets/da9cb916-0d15-4638-a52d-0c052ce44943" />
+
 
 **36** Attack commands from Kali
 
-![36](screenshots/36.png)
+<img width="1463" height="849" alt="36" src="https://github.com/user-attachments/assets/6988a404-5a90-46a6-ab9c-7fd888953c64" />
+
 
 **37** Anomaly logs
 
-![37](screenshots/37.png)
+<img width="1135" height="866" alt="37" src="https://github.com/user-attachments/assets/84aead8e-7b5c-4e2c-b184-f4066ec85076" />
+
 
 **38** Scans from allowed and non-allowed source addresses after hardening
 
-![38](screenshots/38.png)
+<img width="1655" height="333" alt="38" src="https://github.com/user-attachments/assets/b8515733-9bcf-4149-af59-b73b4f4393ec" />
+
 
 **39** Local-in and DoS configuration from the CLI
 
-![39](screenshots/39.png)
+<img width="1127" height="587" alt="39" src="https://github.com/user-attachments/assets/a0b13512-f578-4d50-94f9-9c9db8c9951f" />
+
 
 ## Notes and limitations
 - Management shares port1 with the Trust zone because the evaluation license allows only 3 interfaces. Trusted hosts and local-in policy are used to compensate.
