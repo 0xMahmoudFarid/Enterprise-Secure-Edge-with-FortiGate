@@ -30,59 +30,72 @@ Peer FortiGate with FRRouting on Ubuntu using OSPF and eBGP, then control what t
 
 **12** FRR version and running services
 
-![12](screenshots/12.png)
+<img width="1919" height="269" alt="12" src="https://github.com/user-attachments/assets/49640085-4b5b-4bf8-b903-bbe87c193bfd" />
+
 
 **13** dummy1 address on Ubuntu
 
-![13](screenshots/13.png)
+<img width="854" height="107" alt="13" src="https://github.com/user-attachments/assets/64f54f1a-b38f-4c2d-9426-5fbcbbfe500b" />
+
 
 **14** OSPF configuration on FortiGate
 
-![14](screenshots/14.png)
+<img width="1651" height="320" alt="14" src="https://github.com/user-attachments/assets/6ea37a5e-7715-4668-9686-a5ec7ce5d7df" />
+
 
 **15** OSPF neighbor and routes on FRR
 
-![15](screenshots/15.png)
+<img width="1619" height="389" alt="15" src="https://github.com/user-attachments/assets/f1994282-c182-4b08-92ba-c6c86213b577" />
+
 
 **16** OSPF neighbor and routing table on FortiGate
 
-![16](screenshots/16.png)
+<img width="1856" height="579" alt="16" src="https://github.com/user-attachments/assets/e2514207-50a0-4e12-851a-80c44254e023" />
+
 
 **17** Ping and traceroute from Kali to 172.16.60.1
 
-![17](screenshots/17.png)
+<img width="973" height="461" alt="17" src="https://github.com/user-attachments/assets/3fcc0367-b8cf-40a1-b8df-593e3e572912" />
+
 
 **18** FortiGate routing entry for 172.16.60.0/24
 
-![18](screenshots/18.png)
+<img width="587" height="274" alt="18" src="https://github.com/user-attachments/assets/76b7a740-3d50-41fd-b5a6-a7d0d9ee7d9e" />
+
 
 **19** Forward Traffic log for the test
 
-![19](screenshots/19.png)
+<img width="1662" height="189" alt="19" src="https://github.com/user-attachments/assets/af11fe3f-02cd-4281-a153-30d3ee124177" />
+
 
 **20** BGP configuration on FortiGate
 
-![20](screenshots/20.png)
+<img width="1658" height="243" alt="20" src="https://github.com/user-attachments/assets/26e8abc5-7e2b-4630-b80c-5e3e6496d42a" />
+
 
 **21** BGP summary on FRR
 
-![21](screenshots/21.png)
+<img width="1174" height="433" alt="21" src="https://github.com/user-attachments/assets/76e4e1c9-e854-420c-b996-b9df169268a4" />
+
 
 **22** BGP summary and routes on FortiGate
 
-![22](screenshots/22.png)
+<img width="1226" height="783" alt="22" src="https://github.com/user-attachments/assets/6cd4ed2f-5b03-4d57-8f22-16992197a100" />
+
 
 **23** BGP routes before the filter
 
-![23](screenshots/23.png)
+<img width="941" height="393" alt="23" src="https://github.com/user-attachments/assets/b62bdae1-88ef-4dc1-8875-53991acecc9e" />
 
 **24** Prefix list ALLOW-60-ONLY
 
-![24](screenshots/24.png)
+<img width="1627" height="109" alt="24" src="https://github.com/user-attachments/assets/a295fecd-dcda-4b36-b934-c839bfe17196" />
+
 
 **25** BGP routes and ping results after the filter
 
-![25](screenshots/25.png)
+<img width="1125" height="332" alt="25" src="https://github.com/user-attachments/assets/e02ed42d-e896-4446-9dc3-4b2bd3cc705e" />
+
 
 ## Notes and limitations
 - The dummy1 interface and its addresses are not persistent and must be recreated after an Ubuntu reboot.
